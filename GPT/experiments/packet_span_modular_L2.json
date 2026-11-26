@@ -1,0 +1,54 @@
+{
+  "L": 2,
+  "M": 2,
+  "prime": 1000000007,
+  "degree_bound": 6,
+  "ambient_dimension": 7,
+  "rank_mod_prime": 7,
+  "full_rational_span_certified": true,
+  "generators_tested": 16,
+  "basis": [
+    {
+      "R": 0,
+      "X": 0,
+      "pivot_column": 0,
+      "pivot_before_normalization": 1
+    },
+    {
+      "R": 1,
+      "X": 1,
+      "pivot_column": 1,
+      "pivot_before_normalization": 1000000006
+    },
+    {
+      "R": 2,
+      "X": 1,
+      "pivot_column": 2,
+      "pivot_before_normalization": 1000000004
+    },
+    {
+      "R": 3,
+      "X": 1,
+      "pivot_column": 3,
+      "pivot_before_normalization": 333333330
+    },
+    {
+      "R": 1,
+      "X": 2,
+      "pivot_column": 4,
+      "pivot_before_normalization": 294117649
+    },
+    {
+      "R": 3,
+      "X": 2,
+      "pivot_column": 5,
+      "pivot_before_normalization": 26
+    },
+    {
+      "R": 3,
+      "X": 3,
+      "pivot_column": 6,
+      "pivot_before_normalization": 846153852
+    }
+  ]
+}

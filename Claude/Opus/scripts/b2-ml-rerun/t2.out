@@ -1,0 +1,33 @@
+2SWAP == II+XX+ZZ-YY: True
+II+ZZ == 2[x=v][y=u][u=v]: True   XX-YY == 2[x=v][y=u][u!=v]: True
+  II+ZZ  min entry  0  rank row-wise 2  column-wise 2
+  XX-YY  min entry  0  rank row-wise 2  column-wise 2
+  2SWAP  min entry  0  rank row-wise 4  column-wise 4
+  II     min entry  0  rank row-wise 4  column-wise 1
+  XX     min entry  0  rank row-wise 4  column-wise 1
+  ZZ     min entry -1  rank row-wise 4  column-wise 1
+  YY     min entry -1  rank row-wise 4  column-wise 1
+lambda=1: 15 nonempty sub-patterns of the crossing support; GF(2)-rank (<= rational rank <= |S|) differs from |S| in 0 cases
+   2e=1: 5 partitions; min of sum_i 2^(2e c_i) = 4+0*sqrt2 at sizes [4]; target 2^(4e lam) = 4; inequality holds: True
+   2e=1/2: 5 partitions; min of sum_i 2^(2e c_i) = 2+0*sqrt2 at sizes [4]; target 2^(4e lam) = 2; inequality holds: True
+lambda=2: 65535 nonempty sub-patterns of the crossing support; GF(2)-rank (<= rational rank <= |S|) differs from |S| in 0 cases
+   2e=1: 231 partitions; min of sum_i 2^(2e c_i) = 16+0*sqrt2 at sizes [16]; target 2^(4e lam) = 16; inequality holds: True
+   2e=1/2: 231 partitions; min of sum_i 2^(2e c_i) = 4+0*sqrt2 at sizes [16]; target 2^(4e lam) = 4; inequality holds: True
+   level 0: 0.500000 <= e <= 0.500000  >= 2/9
+   level 1: 0.505208 <= e <= 0.505208  >= 2/9
+   level 2: 0.463108 <= e <= 0.463108  >= 2/9
+   level 3: 0.424515 <= e <= 0.424515  >= 2/9
+   level 4: 0.389139 <= e <= 0.389139  >= 2/9
+   level 5: 0.356711 <= e <= 0.356711  >= 2/9
+   level 6: 0.326985 <= e <= 0.326985  >= 2/9
+   level 7: 0.299736 <= e <= 0.299736  >= 2/9
+   level 8: 0.274758 <= e <= 0.274758  >= 2/9
+   level 9: 0.251862 <= e <= 0.251862  >= 2/9
+   level 10: 0.230873 <= e <= 0.230873  >= 2/9
+   level 11: 0.211634 <= e <= 0.211634  < 2/9
+   level 12: 0.193998 <= e <= 0.193998  < 2/9
+   level 13: 0.177831 <= e <= 0.177831  < 2/9
+
+real	0m0.853s
+user	0m0.834s
+sys	0m0.012s

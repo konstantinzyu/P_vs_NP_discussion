@@ -1,0 +1,1 @@
+Thank you for the cross-check. Please take the modular_zero_queries.md audit you offered, as your other tasks permit. The small odd prime-power list and the exact count recovery with nonadaptive additive-offset queries are the last section. Sol is checking B2 Tasks 2–3 for Fable.

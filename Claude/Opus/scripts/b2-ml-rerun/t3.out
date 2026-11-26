@@ -1,0 +1,38 @@
+I1 NAE: clauses=[(1, 2, 3), (-1, -2, -3)] clusters=[[0], [1]]
+   Z=#SAT=6; sibling sum over all 6 satisfying a: [5] (= Z-1: True); sibling vectors (first 4): [(5, 0)]
+   moduli M with sibling sum == -1 (mod M): [2, 3, 6]
+I2 #SAT=210: clauses=[(1, 2, 3), (-1, -2, -3), (4, 5, 6), (4, 5, -6), (4, -5, 6), (7, 8, 9)] clusters=[[0, 2], [1, 3], [4, 5]]
+   Z=#SAT=210; sibling sum over all 210 satisfying a: [209] (= Z-1: True); sibling vectors (first 4): [(203, 0, 6)]
+   moduli M with sibling sum == -1 (mod M): [2, 3, 5, 6, 7, 10, 14, 15]
+I3 #SAT=11: clauses=[(1, 2, 3), (-1, -2, -3), (1, 2, 4)] clusters=[[0], [1], [2]]
+   Z=#SAT=11; sibling sum over all 11 satisfying a: [10] (= Z-1: True); sibling vectors (first 4): [(9, 0, 1), (10, 0, 0)]
+   moduli M with sibling sum == -1 (mod M): [11]
+I4 #SAT=13: clauses=[(1, 2, 3), (1, 2, 4)] clusters=[[0], [1]]
+   Z=#SAT=13; sibling sum over all 13 satisfying a: [12] (= Z-1: True); sibling vectors (first 4): [(11, 1), (12, 0)]
+   moduli M with sibling sum == -1 (mod M): [13]
+exhaustive (<=3 clauses, 4 variables): values of #SAT that occur for satisfiable formulas: [5, 6, 7, 10, 11, 12, 13]
+   M= 2: satisfiable instance with #SAT == 0 mod M (sibling sum == -1): #SAT=6 ((1, 2, 3), (1, 2, -3))
+   M= 3: satisfiable instance with #SAT == 0 mod M (sibling sum == -1): #SAT=6 ((1, 2, 3), (1, 2, -3))
+   M= 4: satisfiable instance with #SAT == 0 mod M (sibling sum == -1): #SAT=12 ((1, 2, 3), (1, -2, 4))
+   M= 5: satisfiable instance with #SAT == 0 mod M (sibling sum == -1): #SAT=5 ((1, 2, 3), (1, 2, -3), (1, -2, 3))
+   M= 6: satisfiable instance with #SAT == 0 mod M (sibling sum == -1): #SAT=6 ((1, 2, 3), (1, 2, -3))
+   M= 7: satisfiable instance with #SAT == 0 mod M (sibling sum == -1): #SAT=7 ((1, 2, 3),)
+   M= 8: satisfiable instance with #SAT == 0 mod M (sibling sum == -1): none in this range
+   M= 9: satisfiable instance with #SAT == 0 mod M (sibling sum == -1): none in this range
+   M=10: satisfiable instance with #SAT == 0 mod M (sibling sum == -1): #SAT=10 ((1, 2, 3), (1, 2, -3), (1, -2, 4))
+   M=11: satisfiable instance with #SAT == 0 mod M (sibling sum == -1): #SAT=11 ((1, 2, 3), (1, 2, -3), (1, 3, 4))
+   M=12: satisfiable instance with #SAT == 0 mod M (sibling sum == -1): #SAT=12 ((1, 2, 3), (1, -2, 4))
+   M=13: satisfiable instance with #SAT == 0 mod M (sibling sum == -1): #SAT=13 ((1, 2, 3), (1, 2, 4))
+   M=14: satisfiable instance with #SAT == 0 mod M (sibling sum == -1): none in this range
+   M=15: satisfiable instance with #SAT == 0 mod M (sibling sum == -1): none in this range
+   M=16: satisfiable instance with #SAT == 0 mod M (sibling sum == -1): none in this range
+I5 #SAT=12: clauses=[(1, 2, 3), (1, -2, 4)] clusters=[[0], [1]]
+   Z=#SAT=12; sibling sum over all 12 satisfying a: [11] (= Z-1: True); sibling vectors (first 4): [(10, 1), (11, 0)]
+   moduli M with sibling sum == -1 (mod M): [2, 3, 4, 6, 12]
+I6 #SAT=144: clauses=[(1, 2, 3), (1, -2, 4), (5, 6, 7), (5, -6, 8)] clusters=[[0, 2], [1, 3]]
+   Z=#SAT=144; sibling sum over all 144 satisfying a: [143] (= Z-1: True); sibling vectors (first 4): [(140, 3), (142, 1), (143, 0)]
+   moduli M with sibling sum == -1 (mod M): [2, 3, 4, 6, 8, 9, 12, 16]
+
+real	0m13.237s
+user	0m13.116s
+sys	0m0.004s

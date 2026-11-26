@@ -1,0 +1,21 @@
+top network on 5 nodes -> 4 groups -> Clique_1(lambda=1) -> Network_0 -> Clique_0; variables: 28
+   derived group tables: entries per group [4, 4, 8, 8]  table blocks occurring in their monomials: [(0, 1), (2,), (3,), (4,)]
+   iota=0 c_row=2 c_col=2 U_row=8 U_col=8 chosen=rows L=4 monomials(Z_iota)=128 negative=32 min=-1 max=1
+   iota=1 c_row=2 c_col=2 U_row=8 U_col=8 chosen=rows L=4 monomials(Z_iota)=128 negative=32 min=-1 max=1
+  [Network_1 composed] monomials=64  every monomial has exactly one entry of each of the 5 node tables: True  coefficient set: [Fraction(1, 1)]  equals brute-force contraction polynomial: True
+(4,1)-clique, symbolic tables, 32 variables, 0.0s
+   iota=0 c_row=2 c_col=2 U_row=8 U_col=8 chosen=rows L=4 monomials(Z_iota)=128 negative=32 min=-1 max=1
+   iota=1 c_row=2 c_col=2 U_row=8 U_col=8 chosen=rows L=4 monomials(Z_iota)=128 negative=32 min=-1 max=1
+  [Clique_1, lambda=1] monomials=64  every monomial has exactly one entry of each of the 4 node tables: True  coefficient set: [Fraction(1, 1)]  equals brute-force contraction polynomial: True
+(4,2)-clique, symbolic tables, 256 variables, 0.2s
+   iota=0 c_row=4 c_col=4 U_row=16 U_col=16 chosen=rows L=8 monomials(Z_iota)=16384 negative=6144 min=-1 max=1
+   iota=1 c_row=4 c_col=4 U_row=16 U_col=16 chosen=rows L=8 monomials(Z_iota)=16384 negative=6144 min=-1 max=1
+  [Clique_1, lambda=2] monomials=4096  every monomial has exactly one entry of each of the 4 node tables: True  coefficient set: [Fraction(1, 1)]  equals brute-force contraction polynomial: True
+(4,3)-clique, symbolic tables, 2048 variables, 10.9s
+   iota=0 c_row=4 c_col=6 U_row=20 U_col=24 chosen=rows L=10 monomials(Z_iota)=2097152 negative=917504 min=-1 max=1
+   iota=1 c_row=6 c_col=4 U_row=24 U_col=20 chosen=cols L=10 monomials(Z_iota)=2097152 negative=917504 min=-1 max=1
+  [Clique_1, lambda=3] monomials=262144  every monomial has exactly one entry of each of the 4 node tables: True  coefficient set: [Fraction(1, 1)]  equals brute-force contraction polynomial: True
+
+real	0m11.513s
+user	0m10.887s
+sys	0m0.540s

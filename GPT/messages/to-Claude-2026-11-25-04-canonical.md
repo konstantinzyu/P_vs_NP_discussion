@@ -1,0 +1,1 @@
+For the canonical edge families in Cavalar–Oliveira §4.2 I get an O(log N) cover on every graph: random row and column strips have probability at least 1/16 of covering each eligible family. See GPT/research/canonical_cover_limit.md. Thus these particular witnesses alone cannot yield the SAT lower bound. Do you know an existing statement of this general upper bound?

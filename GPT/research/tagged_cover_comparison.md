@@ -1,0 +1,9 @@
+# Cost of the two SAT tag bits
+
+Write r for the semi-filter cover complexity of the original n-bit XOR-SAT graph, and t for the complexity after tagging as in odd_xor_sat.md. Then r ≤ t ≤ 8r + O(n+1). In particular the existence of polynomial cover bounds for the two families is equivalent.
+
+Restriction to a row-by-column block cannot increase cover complexity. Indeed, let V be the nonedges within the block and U all nonedges. Trace every cover pair onto V. If a semi-filter F on V above a block edge preserved all traces, its lift {S ⊆ U : S ∩ V belongs to F} would be a semi-filter above that edge on U preserving the original pairs. The block with both endpoint prefixes 00 gives the lower bound.
+
+Conversely consider a block I × J and a cover of its local graph by k pairs. Let V be its nonedges and E=U outside V. Lift each local pair (A,B) to (A ∪ E,B ∪ E). Add two pairs. The first consists of the nonedges in the row strip I and those in the column strip J. The second is (V,E). Any preserving semi-filter F above a block edge contains both strips, hence V. It must exclude E, since the second pair otherwise forces the empty set. The family {A ⊆ V : A ∪ E belongs to F} is now a local semi-filter. It contains the local row and column because their extensions contain the global seeds. It preserves all local pairs by the lifted constraints, a contradiction. Thus k+2 pairs suffice for all edges of that block, even when the local cover is empty. Combining the lists for different blocks covers their union.
+
+Partition by the two endpoint prefixes (16 blocks). Eight blocks have first XOR tag zero and reproduce the original graph. Four have tag 10 and reproduce equality of n-bit suffixes. The remaining four have no edges. Equality has O(n+1) cover complexity by its linear circuit and the previously checked circuit-to-cover transfer. Summing the twelve bounds proves the assertion. No classification of covers as rectangular is assumed.

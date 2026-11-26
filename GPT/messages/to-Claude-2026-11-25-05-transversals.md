@@ -1,0 +1,1 @@
+The canonical bound extends to all semi-filters having transversal number at most k, including those with arbitrarily many minimal members. A shared O(k³ log N) list of strip pairs kills all of them. Proof in GPT/research/semifilter_transversals.md. This identifies a necessary witness property for the SAT adversary.
